@@ -22,6 +22,7 @@ public:
     std::shared_ptr<CModel> cModel;
     std::shared_ptr<CCollisionBox> cBBox;
     std::shared_ptr<CPlayerInput> cPlayerInput;
+    std::shared_ptr<CObstacle> cObstacle;
 
     bool isActive() const { return m_active; }
     const std::string &tag() const { return m_tag; }

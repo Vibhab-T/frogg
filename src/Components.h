@@ -47,3 +47,11 @@ public:
     bool right = false;
     CPlayerInput() {}
 };
+
+class CObstacle
+{
+public:
+    float speed;
+    int8_t direction;
+    CObstacle(float s, int8_t d) : speed(s), direction(d) {}
+};
